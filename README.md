@@ -2,16 +2,16 @@
 
 ---
 
-<p align="center">
+<p align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=450&height=75&lines=%F0%9F%92%BB+Skills+%26+Interests%3A" alt="Typing SVG" />
   </a>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,html,css,js,bash,lua,python" />
 
-<p align="center">
+<p align="left">
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux">
 <img src="https://img.shields.io/badge/Cybersecurity-FF0000?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white" alt="Cybersecurity">
 <img src="https://img.shields.io/badge/GameDev-6A5ACD?style=for-the-badge&amp;logo=unity&amp;logoColor=white" alt="GameDev" />
