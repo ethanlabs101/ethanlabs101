@@ -112,7 +112,9 @@ Thank you for visiting my profile!
 
 If you found any of my projects interesting, make sure to leave a star ⭐
 
->> Open to freelance and development opportunities!
+>> Seeking entry-level employment in tech. Open to any role where I can learn and contribute.
+>> Especially excited about teams that invest in training, certifications, and long-term growth.
+>> Let's talk: ethanlabs101@proton.me
 
 >> Have a great day!
 
