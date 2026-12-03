@@ -81,6 +81,7 @@ Projects:
 - TerminalTanks
 - terminaltanks-site
 - TerminalTanks-DS
+- practice-projects
 
 [ethanlabs101@archlinux ~]$ cat certs.txt
 
@@ -139,6 +140,7 @@ If you found any of my projects interesting, make sure to leave a star ⭐
 | 🎮 [Terminal Tanks](https://github.com/ethanlabs101/TerminalTanks) | ***A tactical artillery game that runs in your terminal. 123 tanks, 50 missions, 20 bosses, a story and a 277-track soundtrack, built in pure Python with zero dependencies. Play in your terminal or your browser.*** | ✅
 | 🌐 [Terminal Tanks Website](https://ethanlabs101.github.io/terminaltanks-site/) | ***Website for Terminal Tanks: play in the browser, catalog, workshop, jukebox and downloads.*** | ✅
 | 👾 [Terminal Tanks DS](https://github.com/ethanlabs101/TerminalTanks-DS) | ***Terminal Tanks for the Nintendo DS: homebrew port of the turn-based tank artillery game, with music and DS-to-DS wireless.*** | ✅
+| 🖼️ [Practice Projects](https://github.com/ethanlabs101/practice-projects) | ***Non-AI fundamentals grinding. A few documented tools/programs built as practice exercises for efficiency and expertise.*** | ✅
 
 ---
 
