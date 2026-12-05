@@ -116,9 +116,7 @@ Currently:
 
 Thank you for visiting my profile!
 
-If you found any of my projects interesting, make sure to leave a star ⭐
-
->> Seeking entry-level employment in tech. Such as IT support, SOC analyst, and junior security roles.
+>> Seeking entry-level employment in tech. Such as IT support, SOC, and junior security roles.
 >> Especially excited about teams that invest in training, certifications, and long-term growth.
 >> Let's talk: ethanlabs101@proton.me
 
@@ -131,7 +129,7 @@ If you found any of my projects interesting, make sure to leave a star ⭐
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| 🌐 [CPMGARAGESTUDIOS](https://cpmgarage.github.io/cpmgaragestudios/) | ***Full modding platform, web-based GG Lua-IDE, Script Generator, Lua Encryption(encoder/obfuscator), community ecosystem. Built solo from scratch.*** | ✅
+| 🌐 [CPMGARAGESTUDIOS](https://cpmgarage.github.io/cpmgaragestudios/) | ***Full modding platform, web-based GG Lua-IDE, Script Generator, Lua Encryption(encoder/obfuscator), community ecosystem.*** | ✅
 | 🛡️ [GG Lua Mastery](https://github.com/ethanlabs101/gameguardian-lua-script) | ***My scripting origins, research-focused. Demonstrates practical reverse-engineering & automation.*** | ✅
 | 💾 [NeoWave Bash](https://github.com/ethanlabs101/neowave-bash-legacy) | ***Legacy edition of NeoWave Lua. Displays original bash engine, as well as limitations versus its Lua successor.*** | ✅
 | 🌊 [NeoWave Lua](https://github.com/ethanlabs101/neowave-lua) | ***Neofetch/Fastfetch customization engine. Full config engine, custom logos, colors, module overrides, backups, and more.*** | 🚧
@@ -146,6 +144,7 @@ If you found any of my projects interesting, make sure to leave a star ⭐
 | 🌐 [Terminal Tanks Website](https://ethanlabs101.github.io/terminaltanks-site/) | ***Website for Terminal Tanks: play in the browser, catalog, workshop, jukebox and downloads.*** | ✅
 | 👾 [Terminal Tanks DS](https://github.com/ethanlabs101/TerminalTanks-DS) | ***Terminal Tanks for the Nintendo DS: homebrew port of the turn-based tank artillery game, with music and DS-to-DS wireless.*** | ✅
 | 🖼️ [Practice Projects](https://github.com/ethanlabs101/practice-projects) | ***Fundamentals grinding. A few documented tools/programs built as practice exercises for efficiency and expertise.*** | ✅
+| 📡 [PScan](https://github.com/ethanlabs101/PScan) | ***Multithreaded TCP/UDP port scanner and recon tool in Python. Three-state UDP detection via ICMP, host validation, menu-driven TUI.*** | ✅
 
 ---
 
