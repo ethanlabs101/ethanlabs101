@@ -63,7 +63,7 @@ Interests:
 - Infrastructure
 - Terminal software
 - Game development
-- Data Forensics
+- Digital Forensics
 - Malware Analysis/Research
 - Network Pentesting
 - Web Application Pentesting
@@ -91,8 +91,7 @@ Projects:
 [ethanlabs101@archlinux ~]$ cat certs.txt
 
 Certifications:
-
-Currently Working on:
+In progress:
 - PortSwigger SQLi Course/Labs
 - TryHackMe
 - freeCodeCamp Python track - Python scientific computing & data handling
