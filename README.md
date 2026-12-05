@@ -63,6 +63,10 @@ Interests:
 - Infrastructure
 - Terminal software
 - Game development
+- Data Forensics
+- Malware Analysis/Research
+- Network Pentesting
+- Web Application Pentesting
 
 [ethanlabs101@archlinux ~]$ cat projects.txt
 
@@ -82,6 +86,7 @@ Projects:
 - terminaltanks-site
 - TerminalTanks-DS
 - practice-projects
+- PScan
 
 [ethanlabs101@archlinux ~]$ cat certs.txt
 
@@ -113,7 +118,7 @@ Thank you for visiting my profile!
 
 If you found any of my projects interesting, make sure to leave a star ⭐
 
->> Seeking entry-level employment in tech. Open to any role where I can learn and contribute.
+>> Seeking entry-level employment in tech. Such as IT support, SOC analyst, and junior security roles.
 >> Especially excited about teams that invest in training, certifications, and long-term growth.
 >> Let's talk: ethanlabs101@proton.me
 
